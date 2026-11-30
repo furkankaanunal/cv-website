@@ -1,0 +1,16 @@
+{
+  "name": "furkan-cv-website",
+  "version": "1.0.0",
+  "description": "Personal CV website with a Gemini-powered AI chatbot backend for Furkan Kaan Ünal",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  }
+}
